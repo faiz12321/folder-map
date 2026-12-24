@@ -1,0 +1,7 @@
+# Folder Map test notes
+
+From the source root, run `go test -count=1 -v ./...` on Windows for the scanner, guide, file identity, drive guards and junction checks. On Linux, `go test -race ./...` exercises the shared code, not the Windows desktop app. Use fictional files and folders for desktop checks.
+
+For a Windows desktop check, record the Windows build, display scale and measured app client size. For pagination, create 13 unique fictional filenames matching one query. At regular and compact client sizes, record visible result and navigation rectangles, traverse Next and Previous, and resize on the middle page. Verify stable order, no skipped or duplicate names, no overlap, and reachable controls. Pick a local folder, scan it, search for a fictional accented filename, and open the selected original. Verify the exact file's placeholder content in the associated editor and confirm the source files did not change. Use the native Save dialog to create a new HTML file; close Folder Map and reopen that exact file in an offline browser. Check search, names and paths, absence of document content and network requests, and readability in a narrow viewport.
+
+Verify the extracted ZIP members and executable checksum separately from app behavior. `pecheck` inspects the PE architecture and static imports, not runtime modules. `windows-desktop.ps1` is a development test harness and is not required to run the app.
